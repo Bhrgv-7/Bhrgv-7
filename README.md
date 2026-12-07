@@ -2,7 +2,7 @@
 
 # BHRGV DESIGN
 
-### `developer // hacker // creator`
+### `developer // hacker`
 
 ![Developer](https://img.shields.io/badge/DEVELOPER-0d1117?style=for-the-badge&logo=github&logoColor=white)
 ![Hacker Mindset](https://img.shields.io/badge/HACKER%20MINDSET-161b22?style=for-the-badge&logo=hackthebox&logoColor=00ff9d)
@@ -20,22 +20,8 @@
 root@bhrgv:~$ whoami
 ├── developer   — building tools, sites & experiments
 ├── hacker      — curious mind, systems thinker, problem solver
-├── creator     — cars, content & visual design
-└── channels    — @xfvb · AIVONX
+└── designer    — dark interfaces, clean code, sharp visuals
 ```
-
-## `> channels`
-
-<div align="center">
-
-🚗 **Cars & YouTube**
-
-[![YouTube @xfvb](https://img.shields.io/badge/YouTube-@xfvb-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@xfvb)
-![AIVONX](https://img.shields.io/badge/AIVONX-0d1117?style=for-the-badge&logo=youtube&logoColor=ff0000)
-
-**@xfvb** · **AIVONX**
-
-</div>
 
 ## `> stats`
 
