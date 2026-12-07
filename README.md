@@ -2,15 +2,15 @@
 
 # BHRGV DESIGN
 
-### `developer // hacker`
+### `developer`
 
 ![Developer](https://img.shields.io/badge/DEVELOPER-0d1117?style=for-the-badge&logo=github&logoColor=white)
-![Hacker Mindset](https://img.shields.io/badge/HACKER%20MINDSET-161b22?style=for-the-badge&logo=hackthebox&logoColor=00ff9d)
+![Problem Solver](https://img.shields.io/badge/PROBLEM%20SOLVER-161b22?style=for-the-badge&logo=codeforces&logoColor=00ff9d)
 ![Dark Theme](https://img.shields.io/badge/DARK%20THEME-000000?style=for-the-badge&logo=darkreader&logoColor=white)
 
 ---
 
-**Building in the dark. Designing with intent. Breaking limits, not rules.**
+**Building in the dark. Designing with intent. Shipping clean, sharp work.**
 
 </div>
 
@@ -19,8 +19,8 @@
 ```text
 root@bhrgv:~$ whoami
 ├── developer   — building tools, sites & experiments
-├── hacker      — curious mind, systems thinker, problem solver
-└── designer    — dark interfaces, clean code, sharp visuals
+├── focus       — clean code, sharp visuals, dark interfaces
+└── mindset     — curious, systems thinker, problem solver
 ```
 
 ## `> stats`
