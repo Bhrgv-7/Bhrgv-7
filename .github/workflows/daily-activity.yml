@@ -1,0 +1,21 @@
+name: Daily Activity
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update daily log
+        run: |
+          git config user.name "Bhrgv-7"
+          git config user.email "bhrgv.ai@gmail.com"
+          mkdir -p activity
+          echo "$(date -u +%F) - daily build log" >> activity/log.md
+          git add activity/log.md
+          git commit -m "Daily activity $(date -u +%F)" || echo "nothing to commit"
+          git push
