@@ -15,7 +15,20 @@ jobs:
           git config user.name "Bhrgv-7"
           git config user.email "bhrgv.ai@gmail.com"
           mkdir -p activity
-          echo "$(date -u +%F) - daily build log" >> activity/log.md
-          git add activity/log.md
-          git commit -m "Daily activity $(date -u +%F)" || echo "nothing to commit"
+          TODAY=$(date -u +%F)
+          SEED=$(echo "$TODAY" | cksum | cut -d' ' -f1)
+          R=$((SEED % 100))
+          if [ $R -lt 25 ]; then N=1
+          elif [ $R -lt 45 ]; then N=2
+          elif [ $R -lt 60 ]; then N=3
+          elif [ $R -lt 75 ]; then N=5
+          elif [ $R -lt 85 ]; then N=7
+          elif [ $R -lt 95 ]; then N=10
+          else N=14; fi
+          echo "Commits today: $N"
+          for i in $(seq 1 $N); do
+            echo "$TODAY - build log entry $i" >> activity/log.md
+            git add activity/log.md
+            git commit -m "Build log $TODAY ($i)"
+          done
           git push
