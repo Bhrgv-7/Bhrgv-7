@@ -1,109 +1,94 @@
+# Hey, I'm Bhargav 👋
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · bhrgv-7</sub></p>
-<h1>bhrgv-7</h1>
-<h2>Product-minded developer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+## BHRGV DESIGN
 
-<p><a href="https://github.com/bhrgv-7">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/366011216?v=4" width="180" alt="bhrgv-7 GitHub avatar" />
-</td>
-</tr>
-</table>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4222a2f47bca0cc30fa5f5e3b5e33.gif" alt="BHRGV DESIGN banner" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4AB&center=true&vCenter=true&width=600&lines=BHRGV+DESIGN;Creative+Developer;Building+B7+OS;Building+a+2048+Android+Game" alt="Typing animation" />
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+## 📌 About Me
 
-<table width="100%">
+💡 **Creative Developer** blending design and technology to craft engaging, meaningful digital experiences.
+
+- 🔭 Currently building **B7 OS**
+- 🎮 Developing a **2048 Android game**
+- 🎨 Design-first development under **BHRGV DESIGN**
+- 🌱 Always learning, experimenting, and creating
+- 💬 Ask me about Android development, design, and creative software
+
+## 🚀 Featured Projects
+
+<table>
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>1 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>6 contributions · 1 active days</p></td>
-</tr>
-</table>
+<td width="50%" valign="top">
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+### 🖥️ B7 OS
+A creative operating-system concept built with a design-first approach — exploring how an OS can feel personal, clean, and expressive.
 
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>6</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=bhrgv-7"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=bhrgv-7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366011216%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=bhrgv-7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366011216%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="bhrgv-7 GitHub proof metrics" />
-</picture></a>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=bhrgv-7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366011216%3Fv%3D4&repos=bhrgv-7%2FBhrgv-7&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=bhrgv-7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366011216%3Fv%3D4&repos=bhrgv-7%2FBhrgv-7&v=recruiter-projects-1&mode=dark" width="100%" alt="bhrgv-7 selected projects" />
-</picture>
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Bhrgv-7/Bhrgv-7">Bhrgv-7</a></h3>
-<p>BHRGV DESIGN — developer profile</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Bhrgv-7/Bhrgv-7">Read the repository →</a></p>
+<td width="50%" valign="top">
+
+### 🎮 2048 — Android Game
+The classic 2048 puzzle, rebuilt for Android with smooth gameplay and a polished, minimal design.
+
 </td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
+## 📊 GitHub Stats & Trophies
 
-</tr>
-</table>
+<div align="center">
 
-<h2>Technical toolkit</h2>
+<img src="https://github-readme-stats.vercel.app/api?username=Bhrgv-7&show_icons=true&theme=nightowl" alt="Bhrgv-7 GitHub stats" height="170" />
+<img src="https://streak-stats.demolab.com?user=bhrgv-7&theme=nightowl&hide_border=false" alt="Bhrgv-7 contribution streak" height="170" />
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=bhrgv-7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366011216%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=bhrgv-7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366011216%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="bhrgv-7 technology stack" />
-</picture>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhrgv-7&layout=compact&theme=nightowl" alt="Top languages" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=Bhrgv-7&theme=darkhub&no-frame=false&no-bg=false&margin-w=4" alt="GitHub trophies" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bhrgv-7&theme=tokyo-night" alt="Contribution activity graph" width="100%" />
+
+</div>
+
+## 🛠️ Languages & Tools
+
+### 💻 Programming
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="100%" align="center"><sub>Language data will appear as public repositories are indexed.</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=bhrgv-7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366011216%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=bhrgv-7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366011216%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="bhrgv-7 contribution activity" />
-</picture>
+### 🌐 Frontend
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40" />
 </p>
 
-<hr />
+### 📱 Android & Tools
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" />
+</p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/bhrgv-7">GitHub</a></td>
-</tr>
-</table>
+## 🔗 Connect with Me
 
-<p align="center"><sub>bhrgv-7 · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=bhrgv-7">GitSkins</a></sub></p>
+<p>
+<a href="https://github.com/Bhrgv-7"><img src="https://img.shields.io/badge/GitHub-Bhrgv--7-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<div align="center">
+
+<img src="https://www.gitskins.com/api/section/heatmap?username=bhrgv-7&theme=github-dark&mode=dark" alt="github-snake" />
+
+**BHRGV DESIGN** · Built with creativity and code ✨
+
+</div>
