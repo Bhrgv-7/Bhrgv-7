@@ -1,94 +1,131 @@
-# Hey, I'm Bhargav 👋
-
 <div align="center">
 
-## BHRGV DESIGN
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1A120B&height=200&text=BHRGV%20DESIGN&fontSize=52&fontColor=E8C476&fontAlignY=42&desc=Developer%20%C2%B7%20Renaissance%20Archive&descSize=22&descColor=D9C9A3&descAlignY=68" alt="BHRGV DESIGN — Renaissance archive banner" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4AB,100:8E2DE2&height=220&section=header&text=BHRGV%20DESIGN&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="BHRGV DESIGN banner" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=24&pause=1000&color=C9A227&background=1A120B&center=true&vCenter=true&width=700&height=50&lines=Developer;Building+B7+OS;Developing+a+2048+game" alt="Developer — Building B7 OS — Developing a 2048 game" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4AB&center=true&vCenter=true&width=600&lines=BHRGV+DESIGN;Creative+Developer;Building+B7+OS;Building+a+2048+Android+Game" alt="Typing animation" />
+<br />
+
+<img src="https://img.shields.io/github/followers/Bhrgv-7?style=for-the-badge&label=Followers&labelColor=1A120B&color=C9A227" alt="GitHub followers" />
+<a href="https://www.gitskins.com/showcase/Bhrgv-7?skin=renaissance"><img src="https://img.shields.io/badge/GitSkins-Renaissance_Skin-1A120B?style=for-the-badge&labelColor=3B2412&color=C9A227" alt="View the Renaissance skin on GitSkins" /></a>
 
 </div>
 
-## 📌 About Me
-
-💡 **Creative Developer** blending design and technology to craft engaging, meaningful digital experiences.
-
-- 🔭 Currently building **B7 OS**
-- 🎮 Developing a **2048 Android game**
-- 🎨 Design-first development under **BHRGV DESIGN**
-- 🌱 Always learning, experimenting, and creating
-- 💬 Ask me about Android development, design, and creative software
-
-## 🚀 Featured Projects
+---
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="240" align="center" valign="top">
 
-### 🖥️ B7 OS
-A creative operating-system concept built with a design-first approach — exploring how an OS can feel personal, clean, and expressive.
+<img src="https://github.com/Bhrgv-7.png" width="190" alt="Bhrgv-7 avatar" />
+
+### Bhrgv-7
+
+**Developer**
+
+<sub>BHRGV DESIGN</sub>
 
 </td>
-<td width="50%" valign="top">
+<td valign="top">
 
-### 🎮 2048 — Android Game
-The classic 2048 puzzle, rebuilt for Android with smooth gameplay and a polished, minimal design.
+### Persona
+
+Developer building software under **BHRGV DESIGN**.
+
+- 🔭 Currently building **B7 OS**
+- 🎮 Developing a **2048 game**
+- 🗂️ Archive-grade profile, Renaissance edition
+
+#### Tools
+
+<img src="https://img.shields.io/badge/Java-1A120B?style=for-the-badge&logo=openjdk&logoColor=E8C476" alt="Java" />
+<img src="https://img.shields.io/badge/Kotlin-1A120B?style=for-the-badge&logo=kotlin&logoColor=E8C476" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Android_Studio-1A120B?style=for-the-badge&logo=androidstudio&logoColor=E8C476" alt="Android Studio" />
+<img src="https://img.shields.io/badge/Git-1A120B?style=for-the-badge&logo=git&logoColor=E8C476" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-1A120B?style=for-the-badge&logo=github&logoColor=E8C476" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS_Code-1A120B?style=for-the-badge&logo=visualstudiocode&logoColor=E8C476" alt="VS Code" />
+<img src="https://img.shields.io/badge/Figma-1A120B?style=for-the-badge&logo=figma&logoColor=E8C476" alt="Figma" />
+<img src="https://img.shields.io/badge/Canva-1A120B?style=for-the-badge&logo=canva&logoColor=E8C476" alt="Canva" />
 
 </td>
 </tr>
 </table>
 
-## 📊 GitHub Stats & Trophies
+---
+
+## Featured Repositories
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🗄️ B7 OS
+
+A personal operating-system project, currently in development.
+
+<img src="https://img.shields.io/badge/Status-Building-1A120B?style=flat-square&labelColor=3B2412&color=C9A227" alt="Status: Building" />
+<img src="https://img.shields.io/badge/BHRGV_DESIGN-Archive-1A120B?style=flat-square&labelColor=3B2412&color=E8C476" alt="BHRGV DESIGN" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🎲 2048 Game
+
+A 2048 game, currently in development.
+
+<img src="https://img.shields.io/badge/Status-Building-1A120B?style=flat-square&labelColor=3B2412&color=C9A227" alt="Status: Building" />
+<img src="https://img.shields.io/badge/BHRGV_DESIGN-Archive-1A120B?style=flat-square&labelColor=3B2412&color=E8C476" alt="BHRGV DESIGN" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Bhrgv-7&show_icons=true&theme=nightowl" alt="Bhrgv-7 GitHub stats" height="170" />
-<img src="https://streak-stats.demolab.com?user=bhrgv-7&theme=nightowl&hide_border=false" alt="Bhrgv-7 contribution streak" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bhrgv-7&theme=gruvbox" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Bhrgv-7&theme=gruvbox&utcOffset=5.5" alt="Productive time" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhrgv-7&layout=compact&theme=nightowl" alt="Top languages" />
+<br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=Bhrgv-7&theme=darkhub&no-frame=false&no-bg=false&margin-w=4" alt="GitHub trophies" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bhrgv-7&theme=gruvbox" alt="Profile details and contribution graph" width="100%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bhrgv-7&theme=tokyo-night" alt="Contribution activity graph" width="100%" />
+<br /><br />
+
+<img src="https://streak-stats.demolab.com/?user=Bhrgv-7&background=1A120B&border=8A6D2F&stroke=8A6D2F&ring=C9A227&fire=E8C476&currStreakNum=E8C476&sideNums=D9C9A3&currStreakLabel=E8C476&sideLabels=D9C9A3&dates=A68B4B" alt="Contribution streak" />
 
 </div>
 
-## 🛠️ Languages & Tools
+---
 
-### 💻 Programming
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
-</p>
-
-### 🌐 Frontend
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40" />
-</p>
-
-### 📱 Android & Tools
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" />
-</p>
-
-## 🔗 Connect with Me
-
-<p>
-<a href="https://github.com/Bhrgv-7"><img src="https://img.shields.io/badge/GitHub-Bhrgv--7-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+## Language Mix
 
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/heatmap?username=bhrgv-7&theme=github-dark&mode=dark" alt="github-snake" />
+<img src="https://img.shields.io/badge/Markdown-95.6%25-1A120B?style=for-the-badge&labelColor=3B2412&color=C9A227" alt="Markdown 95.6%" />
+<img src="https://img.shields.io/badge/Python-4.4%25-1A120B?style=for-the-badge&labelColor=3B2412&color=E8C476" alt="Python 4.4%" />
 
-**BHRGV DESIGN** · Built with creativity and code ✨
+</div>
+
+---
+
+## Contribution Signal
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/C9A227/Bhrgv-7" alt="Contribution heatmap" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>BHRGV DESIGN · Developer · Renaissance archive</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=3B2412&height=60" alt="Renaissance footer" width="100%" />
 
 </div>
