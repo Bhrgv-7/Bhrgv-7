@@ -4,7 +4,7 @@
 
 ## BHRGV DESIGN
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4222a2f47bca0cc30fa5f5e3b5e33.gif" alt="BHRGV DESIGN banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4AB,100:8E2DE2&height=220&section=header&text=BHRGV%20DESIGN&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="BHRGV DESIGN banner" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4AB&center=true&vCenter=true&width=600&lines=BHRGV+DESIGN;Creative+Developer;Building+B7+OS;Building+a+2048+Android+Game" alt="Typing animation" />
 
